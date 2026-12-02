@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "minecraft:chain"
+    },
+    "b": {
+      "item": "minecraft:glowstone_dust"
+    },
+    "c": {
+      "item": "minecraft:red_dye"
+    },
+    "d": {
+      "item": "minecraft:blue_dye"
+    },
+    "e": {
+      "item": "minecraft:lime_dye"
+    },
+    "f": {
+      "item": "minecraft:yellow_dye"
+    }
+  },
+  "pattern": [
+    " a ",
+    "cbd",
+    " ef"
+  ],
+  "result": {
+    "count": 4,
+    "id": "xmasmod:string_lights_rainbow"
+  }
+}

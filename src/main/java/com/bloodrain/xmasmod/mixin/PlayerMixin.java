@@ -20,7 +20,7 @@ public abstract class PlayerMixin extends LivingEntity {
         super(entityType, level);
     }
 
-    @Inject(at = @At("HEAD"), method = "eat")
+    @Inject(at = @At("TAIL"), method = "eat")
     private void d(Level level, ItemStack food, FoodProperties foodProperties, CallbackInfoReturnable<ItemStack> cir) {
         if (food.getItem() instanceof GingerbreadArmorItem) {
             food.hurtAndBreak(20, this, EquipmentSlot.MAINHAND);

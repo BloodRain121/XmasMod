@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "xmasmod:gingerbread_dough"
+    },
+    {
+      "item": "xmasmod:sugar_glaze"
+    },
+    {
+      "item": "xmasmod:baking_pan_star"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "xmasmod:gingerbread_star"
+  }
+}

@@ -9,7 +9,6 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.player.Player;
-import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.component.ItemAttributeModifiers;
@@ -48,7 +47,9 @@ public class CandySwordItem extends Item {
 
     @Override
     public ItemStack finishUsingItem(ItemStack stack, Level level, LivingEntity livingEntity) {
-        FoodProperties foodproperties = stack.getFoodProperties(livingEntity);
+        if (livingEntity instanceof Player player) {
+            player.getFoodData().eat(stack.getFoodProperties(livingEntity));
+        }
         stack.hurtAndBreak(20, livingEntity, EquipmentSlot.MAINHAND);
         return stack;
     }

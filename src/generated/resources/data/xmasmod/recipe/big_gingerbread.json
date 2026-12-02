@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "xmasmod:sugar_glaze"
+    },
+    "b": {
+      "item": "xmasmod:gingerbread_dough"
+    }
+  },
+  "pattern": [
+    "aaa",
+    "bbb",
+    "bbb"
+  ],
+  "result": {
+    "count": 1,
+    "id": "xmasmod:big_gingerbread"
+  }
+}

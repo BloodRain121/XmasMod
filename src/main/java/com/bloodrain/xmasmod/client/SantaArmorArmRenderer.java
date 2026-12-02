@@ -2,7 +2,6 @@ package com.bloodrain.xmasmod.client;
 
 import com.bloodrain.xmasmod.XmasMod;
 import net.minecraft.resources.ResourceLocation;
-import software.bernie.geckolib.model.DefaultedItemGeoModel;
 import software.bernie.geckolib.model.GeoModel;
 import software.bernie.geckolib.renderer.GeoObjectRenderer;
 

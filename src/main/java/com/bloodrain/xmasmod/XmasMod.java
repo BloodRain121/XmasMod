@@ -20,19 +20,13 @@ public class XmasMod {
     public XmasMod(IEventBus modEventBus, ModContainer modContainer) {
         XMBlocks.BLOCKS.register(modEventBus);
         XMItems.ITEMS.register(modEventBus);
-        ModCreativeModeTabs.CREATIVE_MODE_TABS.register(modEventBus);
+        XMCreativeModeTabs.CREATIVE_MODE_TABS.register(modEventBus);
         XMEffects.MOB_EFFECTS.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(this);
 
-        //modEventBus.addListener(this::addCreative);
+        modEventBus.addListener(XMCreativeModeTabs::addCreative);
     }
-
-//    public void addCreative(BuildCreativeModeTabContentsEvent event) {
-//        if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
-//            event.accept(EXAMPLE_BLOCK_ITEM);
-//        }
-//    }
 
     @SubscribeEvent
     public void onServerStarting(ServerStartingEvent event) {

@@ -10,5 +10,5 @@ public class XMEffects {
     public static final DeferredRegister<MobEffect> MOB_EFFECTS =
             DeferredRegister.create(BuiltInRegistries.MOB_EFFECT, XmasMod.MODID);
 
-    public static final DeferredHolder<MobEffect, MobEffect> WARMTH = MOB_EFFECTS.register("warmth", () -> new WarmthEffect());
+    public static final DeferredHolder<MobEffect, MobEffect> WARMTH = MOB_EFFECTS.register("warmth", WarmthEffect::new);
 }

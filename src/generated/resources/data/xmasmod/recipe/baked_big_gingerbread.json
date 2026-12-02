@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "xmasmod:big_gingerbread"
+  },
+  "result": {
+    "count": 1,
+    "id": "xmasmod:baked_big_gingerbread"
+  }
+}

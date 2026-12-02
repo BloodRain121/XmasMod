@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "a": {
+      "item": "xmasmod:candy_cane"
+    }
+  },
+  "pattern": [
+    "a",
+    "a",
+    "a"
+  ],
+  "result": {
+    "count": 1,
+    "id": "xmasmod:candy_sword"
+  }
+}

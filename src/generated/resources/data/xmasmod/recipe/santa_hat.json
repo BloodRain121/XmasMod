@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "minecraft:red_wool"
+    },
+    "b": {
+      "item": "minecraft:white_wool"
+    }
+  },
+  "pattern": [
+    "ba ",
+    "aaa",
+    "bbb"
+  ],
+  "result": {
+    "count": 1,
+    "id": "xmasmod:santa_hat"
+  }
+}

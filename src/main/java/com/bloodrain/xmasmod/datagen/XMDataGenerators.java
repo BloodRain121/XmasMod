@@ -26,7 +26,7 @@ public class XMDataGenerators {
 
         generator.addProvider(event.includeServer(), new LootTableProvider(packOutput, Collections.emptySet(),
                 List.of(new LootTableProvider.SubProviderEntry(XMBlockLootTableProvider::new, LootContextParamSets.BLOCK)), lookupProvider));
-
+        generator.addProvider(event.includeServer(), new XMRecipeProvider(packOutput, lookupProvider));
         generator.addProvider(event.includeClient(), new XMItemModelProvider(packOutput, existingFileHelper));
         generator.addProvider(event.includeClient(), new XMBlockStateProvider(packOutput, existingFileHelper));
     }
