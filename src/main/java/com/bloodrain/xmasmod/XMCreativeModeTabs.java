@@ -39,14 +39,7 @@ public class XMCreativeModeTabs {
                 output.accept(BAKED_GINGERBREAD_STAR.get());
                 output.accept(BAKED_GINGERBREAD_TREE.get());
                 output.accept(XMBlocks.BAKED_BIG_GINGERBREAD.get());
-                output.accept(GINGERBREAD_HELMET.get());
-                output.accept(GINGERBREAD_CHESTPLATE.get());
-                output.accept(GINGERBREAD_LEGGINGS.get());
-                output.accept(GINGERBREAD_BOOTS.get());
                 output.accept(SANTA_HAT.get());
-                output.accept(SANTA_JACKET.get());
-                output.accept(SANTA_PANTS.get());
-                output.accept(SANTA_BOOTS.get());
                 output.accept(XMBlocks.SNOW_BRICKS.get());
                 output.accept(XMBlocks.SNOW_BRICK_STAIRS.get());
                 output.accept(XMBlocks.SNOW_BRICK_SLAB.get());
